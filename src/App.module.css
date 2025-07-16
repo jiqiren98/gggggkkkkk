@@ -1,0 +1,39 @@
+.tabBar{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #fff;
+    z-index: 100;
+}
+
+@font-face {
+    font-family: "iconfont"; /* Project id 4895172 */
+    src: url('//at.alicdn.com/t/c/font_4895172_sc0usja806l.woff2?t=1751340819225') format('woff2'),
+         url('//at.alicdn.com/t/c/font_4895172_sc0usja806l.woff?t=1751340819225') format('woff'),
+         url('//at.alicdn.com/t/c/font_4895172_sc0usja806l.ttf?t=1751340819225') format('truetype');
+  }
+  
+  .iconfont {
+    font-family: "iconfont" !important;
+    font-size: 16px;
+    font-style: normal;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  .icon-u138:before {
+    content: "\e605";
+  }
+  
+  .icon-weibiaoti--:before {
+    content: "\e60c";
+  }
+  
+  .icon-xiaoxi3:before {
+    content: "\e736";
+  }
+  
+  .icon-shouye:before {
+    content: "\e674";
+  }
+  

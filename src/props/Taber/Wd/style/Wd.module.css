@@ -1,0 +1,156 @@
+.container {
+    background: #fff;
+    min-height: 100vh;
+    font-family: '微软雅黑', Arial, sans-serif;
+    color: #222;
+  }
+  
+  /* 顶部栏 */
+  .header {
+    display: flex;
+    align-items: center;
+    padding: 20px 16px 10px 16px;
+    border-bottom: 1px solid #f0f0f0;
+    position: relative;
+  }
+  .avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    margin-right: 16px;
+    object-fit: cover;
+    border: 2px solid #eee;
+  }
+  .userInfo {
+    flex: 1;
+  }
+  .nickname {
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+  }
+  .vip {
+    background: #fff7e6;
+    color: #ff9800;
+    font-size: 12px;
+    border-radius: 8px;
+    padding: 2px 8px;
+    margin-left: 8px;
+  }
+  .desc {
+    font-size: 13px;
+    color: #888;
+    margin-top: 4px;
+  }
+  
+  /* 统计栏 */
+  .stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 16px 0;
+    border-bottom: 8px solid #f5f5f5;
+    background: #fff;
+  }
+  .statsNum {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+  }
+  .statsLabel {
+    font-size: 13px;
+    color: #888;
+    text-align: center;
+    margin-top: 2px;
+  }
+  
+  /* 九宫格功能区 */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px 0;
+    padding: 18px 0 10px 0;
+    background: #fff;
+  }
+  .gridItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 14px;
+    color: #444;
+    cursor: pointer;
+  }
+  .icon {
+    font-size: 22px;
+    margin-bottom: 4px;
+  }
+  
+  /* 签到/任务区 */
+  .signinBox {
+    background: #fff;
+    margin: 12px 0;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+  }
+  .signinTitle {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 4px;
+  }
+  .signinDesc {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 10px;
+  }
+  .signinContent {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  .signinImg {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    margin-right: 12px;
+    object-fit: cover;
+  }
+  .signinInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .signinNum {
+    font-size: 22px;
+    color: #43c01e;
+    font-weight: bold;
+  }
+  .signinLabel, .signinTask {
+    font-size: 13px;
+    color: #888;
+  }
+  .signinBtn {
+    width: 100%;
+    background: #ff9800;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 0;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 6px;
+    transition: background 0.2s;
+  }
+  .signinBtn:hover {
+    background: #e68900;
+  }
+  .span{
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    border: 1px solid #FF9800;
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: #FF9800;
+  }
