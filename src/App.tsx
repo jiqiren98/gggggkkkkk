@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { TabBar } from 'antd-mobile';
 import { Outlet, useNavigate } from 'react-router-dom';
 import style from './App.module.css'
@@ -46,7 +46,6 @@ export default function App() {
         icon: <span className={`${style.iconfont} ${style['icon-weibiaoti--']}`}></span>,
     },
 ];
-const [activeKey, setActiveKey] = useState<string>('todo');
 
   return (
     <div>
